@@ -35,7 +35,7 @@ StudioStack helps you manage your students, schedule lessons, track payments, an
 
 ### 📊 Reports
 - **Upcoming Lessons** — see what's on your schedule *(Free)*
-- **Students by Frequency** — breakdown by lesson frequency *(Free)*
+- **Students by Frequency** — breakdown of your students by lesson frequency *(Free)*
 - **Income Report** — earnings by date range with student drill-down *(Pro)*
 - **Lessons by Type** — see which lesson categories are most popular *(Pro)*
 - **Open Time Slots** — find gaps in your schedule and book directly *(Pro)*
@@ -58,9 +58,11 @@ StudioStack helps you manage your students, schedule lessons, track payments, an
 - **Appearance** — Light, Dark, or System theme
 
 ### 🛡️ Data Privacy
-- **All data stored locally on your device** — nothing is uploaded to any server
-- No analytics, no tracking, no ads
-- In-app purchases handled securely through Apple's StoreKit
+- App records are stored on your device. When Pro is active and iCloud sync is in use, records sync to your private iCloud database through Apple's CloudKit.
+- StudioStack does not collect or transmit MetricKit diagnostic report payloads.
+- Calendar Sync and exports/shares are user-directed features; details are handled by the selected Apple or sharing destination services.
+- No analytics, tracking, or advertising SDKs are used by StudioStack.
+- In-app purchases are processed through Apple's StoreKit.
 - [View our Privacy Policy](privacy-policy.md)
 
 ---
