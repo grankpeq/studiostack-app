@@ -58,11 +58,11 @@ StudioStack helps you manage your students, schedule lessons, track payments, an
 - **Appearance** — Light, Dark, or System theme
 
 ### 🛡️ Data Privacy
-- App records are stored on your device. When Pro is active and iCloud sync is in use, records sync to your private iCloud database through Apple's CloudKit.
-- StudioStack does not collect or transmit MetricKit diagnostic report payloads.
-- Calendar Sync and exports/shares are user-directed features; details are handled by the selected Apple or sharing destination services.
+- App records are stored on your device. When Pro is active and iCloud sync is in use, records sync with your iCloud account and other devices signed in to that account.
+- StudioStack does not collect or send automatic crash or performance reports.
+- Calendar Sync and exports/shares are actions you choose; information is handled by the Apple or sharing service you select.
 - No analytics, tracking, or advertising SDKs are used by StudioStack.
-- In-app purchases are processed through Apple's StoreKit.
+- Apple processes in-app purchases.
 - [View our Privacy Policy](privacy-policy.md)
 
 ---
